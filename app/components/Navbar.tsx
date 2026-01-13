@@ -107,7 +107,7 @@ export default function Navbar() {
           >
             <div className="flex items-center justify-between px-8 h-20 border-b border-neutral-800">
               <Image
-                src="/logo.svg"
+                src="/logo.png"
                 alt="Supplements"
                 width={160}
                 height={40}
